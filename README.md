@@ -46,7 +46,7 @@ Generate the static site and publish it with Surge:
 bun run deploy:surge
 ```
 
-The first run may ask you to sign in or create a Surge account and choose a `*.surge.sh` address (or enter a domain you own). Nuxt writes the deployable static files to `.output/public`; the five site pages are prerendered for direct links and refreshes.
+The first run may ask you to sign in or create a Surge account. The command requests a new generated `*.surge.sh` address. Nuxt writes the deployable static files to `.output/public`; the five site pages are prerendered for direct links and refreshes.
 
 You can generate the files without publishing by running `bun run generate`.
 

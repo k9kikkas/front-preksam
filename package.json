@@ -6,7 +6,7 @@
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
-    "deploy:surge": "bun run generate && bunx surge .output/public",
+    "deploy:surge": "bun run generate && bunx surge .output/public _",
     "images:optimize": "node scripts/optimize-images.mjs",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
