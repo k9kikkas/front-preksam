@@ -2,7 +2,7 @@
   <div class="site-shell">
     <a class="skip-link" href="#main">Liigu põhisisu juurde</a>
     <header class="site-header">
-      <NuxtLink class="brand" to="/" aria-label="Cosmos, avaleht"><span class="brand-mark">C</span><span class="brand-name">OSmOS</span><span class="brand-star">✦</span></NuxtLink>
+      <NuxtLink class="brand" to="/" aria-label="Cosmos, avaleht"><picture><source srcset="/images/cosmos-logo.svg" type="image/svg+xml"><img src="/images/cosmos-logo.png" alt="" width="143" height="97"></picture></NuxtLink>
       <nav class="primary-nav" aria-label="Põhinavigatsioon">
         <NuxtLink v-for="item in navItems" :key="item.to" :to="item.to" :aria-current="isCurrent(item.to) ? 'page' : undefined">{{ item.label }}</NuxtLink>
       </nav>
