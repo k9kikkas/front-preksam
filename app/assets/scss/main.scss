@@ -120,7 +120,8 @@ main { flex: 1; }
 .news-section details[open] summary { list-style: disclosure-open; }
 .news-section details p { padding-left: 30px; }
 .map-banner { position: relative; height: clamp(300px, 35vw, 620px); overflow: hidden; background: #e9e2c7; }
-.map-art { position: absolute; inset: 0; background: #e9e2c7; }
+.map-art { position: absolute; inset: 0; }
+.map-art img { width: 100%; height: 100%; object-fit: cover; }
 .map-pin { position: absolute; left: 55%; top: 18%; color: $orange; font: 800 30px Arial,sans-serif; text-align: center; }
 .map-message { position: absolute; top: 21%; left: 16%; display: flex; flex-direction: column; align-items: start; gap: 20px; color: $blue; }
 .map-message strong { font-size: clamp(54px, 7vw, 115px); }

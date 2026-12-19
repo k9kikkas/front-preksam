@@ -7,6 +7,7 @@ const sources = [
   { file: 'planetarium.jpg', name: 'planetarium', widths: [960, 1600] },
   { file: 'planetarium-show.jpg', name: 'planetarium-show', widths: [640, 1280] },
   { file: 'fox.jpg', name: 'fox', widths: [640, 1280] },
+  { file: 'map.png', name: 'map', widths: [960, 1427] },
 ]
 await mkdir(root, { recursive: true })
 for (const image of sources) {
