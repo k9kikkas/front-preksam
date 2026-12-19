@@ -1,0 +1,4 @@
+<template>
+  <main id="main" class="contact-page"><header class="page-heading"><h1>Kontaktivorm</h1></header><form class="contact-form" @submit.prevent="sent = true"><label class="visually-hidden" for="name">Nimi</label><input id="name" v-model="name" autocomplete="name" required placeholder="Nimi"><label class="visually-hidden" for="email">Email</label><input id="email" v-model="email" autocomplete="email" type="email" required placeholder="Email"><label class="visually-hidden" for="message">Sõnum</label><textarea id="message" v-model="message" required placeholder="Sõnum"></textarea><button type="submit">SAADA</button><p v-if="sent" class="form-status" role="status">Aitäh! Sinu sõnum on valmis.</p></form></main>
+</template>
+<script setup lang="ts">import { ref } from 'vue'; const name = ref(''); const email = ref(''); const message = ref(''); const sent = ref(false)</script>
