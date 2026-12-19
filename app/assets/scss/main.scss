@@ -120,7 +120,7 @@ main { flex: 1; }
 .news-section details[open] summary { list-style: disclosure-open; }
 .news-section details p { padding-left: 30px; }
 .map-banner { position: relative; height: clamp(300px, 35vw, 620px); overflow: hidden; background: #e9e2c7; }
-.map-art { position: absolute; inset: 0; background-color: #e9e2c7; background-image: linear-gradient(28deg, transparent 48%, rgba(255,255,255,.8) 49%, rgba(255,255,255,.8) 50%, transparent 51%),linear-gradient(112deg, transparent 48%, rgba(255,255,255,.8) 49%, rgba(255,255,255,.8) 50%, transparent 51%),linear-gradient(0deg, #a5b383 0 24%, transparent 24% 100%); background-size: 230px 160px, 210px 180px, 100% 100%; }
+.map-art { position: absolute; inset: 0; background: #e9e2c7; }
 .map-pin { position: absolute; left: 55%; top: 18%; color: $orange; font: 800 30px Arial,sans-serif; text-align: center; }
 .map-message { position: absolute; top: 21%; left: 16%; display: flex; flex-direction: column; align-items: start; gap: 20px; color: $blue; }
 .map-message strong { font-size: clamp(54px, 7vw, 115px); }
