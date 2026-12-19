@@ -83,7 +83,8 @@ main { flex: 1; }
 .footer-main h2 { margin: 0 0 14px; font: 800 38px/1.2 Arial,sans-serif; }
 .footer-main p { margin: 0 0 18px; font-size: 21px; line-height: 1.55; }
 .footer-main .icon-line { display: flex; align-items: center; gap: 16px; margin-bottom: 10px; }
-.icon-line > span:first-child { width: 30px; flex: 0 0 30px; text-align: center; font-family: Arial,sans-serif; font-size: 22px; }
+.icon-line-icon { width: 32px; height: 32px; flex: 0 0 32px; display: flex; align-items: center; justify-content: center; }
+.icon-line-icon picture, .icon-line-icon img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .icon-line a { text-decoration: none; }
 .icon-line a:hover { text-decoration: underline; }
 .holiday-hours { margin-top: 27px !important; }
@@ -121,7 +122,8 @@ main { flex: 1; }
 .map-banner { position: relative; height: clamp(300px, 35vw, 620px); overflow: hidden; background: #e9e2c7; }
 .map-art { position: absolute; inset: 0; }
 .map-art img { width: 100%; height: 100%; object-fit: cover; }
-.map-pin { position: absolute; left: 55%; top: 18%; color: $orange; font: 800 30px Arial,sans-serif; text-align: center; }
+.map-pin { position: absolute; left: 55%; top: 18%; display: flex; flex-direction: column; align-items: center; color: $orange; font: 800 30px Arial,sans-serif; text-align: center; }
+.map-pin img { width: 47px; height: 45px; object-fit: contain; filter: brightness(0) saturate(100%) invert(69%) sepia(90%) saturate(638%) hue-rotate(2deg) brightness(92%) contrast(88%); }
 .map-message { position: absolute; top: 21%; left: 16%; display: flex; flex-direction: column; align-items: start; gap: 20px; color: $blue; }
 .map-message strong { font-size: clamp(54px, 7vw, 115px); }
 .map-message a { padding: 4px 12px; border-radius: 20px; color: white; background: $gold; font: 700 20px Arial,sans-serif; text-decoration: none; }
