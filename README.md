@@ -38,6 +38,18 @@ yarn dev
 bun run dev
 ```
 
+## Deploy to Surge
+
+Generate the static site and publish it with Surge:
+
+```bash
+bun run deploy:surge
+```
+
+The first run may ask you to sign in or create a Surge account and choose a `*.surge.sh` address (or enter a domain you own). Nuxt writes the deployable static files to `.output/public`; the five site pages are prerendered for direct links and refreshes.
+
+You can generate the files without publishing by running `bun run generate`.
+
 ## Production
 
 Build the application for production:
