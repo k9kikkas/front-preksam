@@ -1,7 +1,7 @@
 <template>
   <main id="main">
     <section class="home-hero" aria-labelledby="hero-title">
-      <picture class="hero-image"><source type="image/avif" srcset="/images/planetarium-597.avif 597w"><source type="image/webp" srcset="/images/planetarium-597.webp 597w"><img src="/images/planetarium.jpg" srcset="/images/planetarium-597.jpg 597w" sizes="100vw" width="597" height="335" alt="Cosmos planetaariumi kuppel mere ääres" fetchpriority="high"></picture>
+      <picture class="hero-image"><source type="image/avif" srcset="/images/planetarium-960.avif 960w, /images/planetarium-1600.avif 1600w, /images/planetarium-2560.avif 2560w"><source type="image/webp" srcset="/images/planetarium-960.webp 960w, /images/planetarium-1600.webp 1600w, /images/planetarium-2560.webp 2560w"><img src="/images/planetarium.jpg" srcset="/images/planetarium-960.jpg 960w, /images/planetarium-1600.jpg 1600w, /images/planetarium-2560.jpg 2560w" sizes="100vw" width="3931" height="2211" alt="Cosmos planetaariumi kuppel mere ääres" fetchpriority="high"></picture>
       <h1 id="hero-title">COSMOS:<br><span>LINNA PLANETAARIUM</span></h1>
     </section>
     <div class="gold-rule"></div>

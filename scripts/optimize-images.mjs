@@ -4,7 +4,7 @@ import path from 'node:path'
 
 const root = path.resolve('public/images')
 const sources = [
-  { file: 'planetarium.jpg', name: 'planetarium', widths: [960, 1600] },
+  { file: 'planetarium.jpg', name: 'planetarium', widths: [960, 1600, 2560] },
   { file: 'planetarium-show.jpg', name: 'planetarium-show', widths: [640, 1280] },
   { file: 'fox.jpg', name: 'fox', widths: [640, 1280] },
   { file: 'map.png', name: 'map', widths: [960, 1427] },
